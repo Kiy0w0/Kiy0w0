@@ -5,7 +5,7 @@
 ### Low-level experiments, useful automation, and little corners of the web
 
 <a href="https://kuromi.foo">
-  <img src="https://img.shields.io/badge/field_notes-kuromi.foo-17131f?style=for-the-badge" alt="Personal field notes at kuromi.foo" />
+  <img src="https://img.shields.io/badge/field_notes-miu.codes-17131f?style=for-the-badge" alt="Personal field notes at kuromi.foo" />
 </a>
 <a href="https://discord.com/users/586802340607164417">
   <img src="https://lanyard-profile-readme.vercel.app/api/586802340607164417?bg=00000000" alt="Discord presence" />
